@@ -253,6 +253,13 @@ td.hl{color:var(--tang);font-weight:700}
 .feats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
 .feats div{background:rgba(255,255,255,.16);padding:14px 16px;font-weight:700;font-size:14px}
 .contact .btn.fill{background:var(--leaf-deep);border-color:var(--leaf-deep)}
+.way{font-family:var(--f-head);font-weight:900;font-size:20px;margin-top:30px;scroll-margin-top:70px}
+.btns.maps{margin-top:12px}
+.btn.map{border:0;padding:14px 22px;font-size:15px;min-width:220px;justify-content:center;box-shadow:0 6px 14px -8px rgba(0,0,0,.4)}
+.btn.map .mi{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;font-family:var(--f-num);font-weight:900;font-size:14px}
+.btn.kakao{background:#fee500;color:#191600}.btn.kakao .mi{background:#191600;color:#fee500}
+.btn.naver{background:#03c75a;color:#fff}.btn.naver .mi{background:#fff;color:#03c75a}
+@media (max-width:480px){.btn.map{flex:1 1 100%;min-width:0}}
 footer{background:var(--leaf-deep);color:#a9bfb0;font-size:12.5px}
 footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-block:22px}
 
@@ -641,8 +648,12 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
           <div><dt>Tel · Order</dt><dd><a id="tel" href="tel:01036991473" style="font-size:20px;text-decoration:none">010-3699-1473</a><button class="copy" id="copyTel" type="button">번호 복사</button></dd></div>
           <div><dt>Community</dt><dd><a href="http://gamgyul.kr" target="_blank" rel="noopener">gamgyul.kr</a></dd></div>
         </dl>
+        <h3 class="way" id="way">찾아오시는 길</h3>
+        <div class="btns maps">
+          <a class="btn map kakao" href="https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%ED%9A%A8%EB%8F%88%EB%A1%9C%2095" target="_blank" rel="noopener"><span class="mi">K</span>카카오맵으로 길찾기</a>
+          <a class="btn map naver" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%ED%9A%A8%EB%8F%88%EB%A1%9C%2095" target="_blank" rel="noopener"><span class="mi">N</span>네이버 지도로 길찾기</a>
+        </div>
         <div class="btns">
-          <a class="btn fill" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%ED%9A%A8%EB%8F%88%EB%A1%9C%2095" target="_blank" rel="noopener">네이버 지도 ↗</a>
           <a class="btn" href="http://gamgyul.kr" target="_blank" rel="noopener">감귤사랑동호회 ↗</a>
         </div>
       </div>
@@ -657,11 +668,11 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
 </section>
 </main>
 <div class="dolldam" aria-hidden="true"></div>
-<footer><div class="in"><span>© 샛별한라봉농장 · 김종우 명인</span><span>B안 · Jeju Citrus Editorial</span></div></footer>
+<footer><div class="in"><span>© 샛별한라봉농장 · 김종우 명인</span><span>제주특별자치도 서귀포시 효돈로 95 · 010-3699-1473</span></div></footer>
 
 <div class="dock">
   <a class="btn fill" href="tel:01036991473">☎ 010-3699-1473</a>
-  <a class="btn" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%ED%9A%A8%EB%8F%88%EB%A1%9C%2095" target="_blank" rel="noopener">오시는 길</a>
+  <a class="btn" href="#way">찾아오시는 길</a>
 </div>
 
 <script>
