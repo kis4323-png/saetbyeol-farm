@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="2021 대한민국 최고 농업기술 명인 김종우 · 샛별한라봉농장 (제주 서귀포시 효돈동)">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>김종우 명인 · 샛별한라봉농장</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@100;300;800;900&family=Noto+Sans+KR:wght@300;500;700;900&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* Layout: 에디토리얼 풀블리드 밴드. 왼쪽에 고정되는 대형 얇은 섹션 번호, 오른쪽 본문. 제주 감귤 분위기: 귤빛·감귤잎 초록·현무암 돌담·귤 단면 링. 의도적 단일(라이트) 테마. */
+:root{
+  --paper:#f8f8f3; --ink:#1d2420; --muted:#5f6a62; --line:#cfd5cc;
+  --tang:#f27a1a; --tang-soft:#ffe3c7; --blossom:#fff5dc; --leaf:#2f6a42; --leaf-deep:#163626;
+  --basalt:#2a2c2b; --basalt-2:#3a3d3b; --sea:#cfe9e8; --pink:#f8d6cf;
+  --f-num:"Big Shoulders Display",Impact,sans-serif;
+  --f-head:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.8;word-break:keep-all;padding-bottom:80px}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tang);outline-offset:3px}
+p{margin:0}
+h2,h3,h4{margin:0;text-wrap:balance}
+.in{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(22,54,38,.96);color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--leaf-deep)}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-head);font-weight:700;font-size:14px}
+.bar nav{display:flex;gap:18px;font-family:var(--f-num);font-weight:800;letter-spacing:.08em;font-size:14px}
+.bar nav a{text-decoration:none;opacity:.8}.bar nav a:hover{opacity:1;color:var(--tang-soft)}
+.bar .call{background:var(--tang);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+@media (max-width:900px){.bar nav{display:none}}
+
+/* citrus slice ring */
+.slice{width:var(--s,48px);height:var(--s,48px);flex:none;display:block}
+
+/* hero */
+.hero{background:var(--leaf-deep);color:#fff;position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding-block:clamp(48px,7vw,96px) 0;position:relative;z-index:1}
+.hero .in > *{min-width:0}
+.kicker{font-family:var(--f-num);font-weight:800;letter-spacing:.22em;font-size:13px;color:var(--tang-soft);text-transform:uppercase}
+.hero .tit{display:flex;align-items:center;gap:12px;margin-top:18px;font-weight:500;font-size:14.5px;color:#d9e6dc}
+.hero h1{font-family:var(--f-head);font-weight:900;font-size:clamp(68px,11vw,148px);line-height:1.05;letter-spacing:.04em;margin:18px 0 10px}
+.hero h1 span{color:var(--tang)}
+.hero .role{font-weight:500;color:#d9e6dc}
+.hero .slogan{font-family:var(--f-head);font-weight:300;font-size:clamp(20px,2.4vw,27px);line-height:1.55;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);max-width:28ch}
+.hero .slogan b{font-weight:700;color:var(--tang-soft)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:1.5px solid currentColor}
+.btn.fill{background:var(--tang);border-color:var(--tang);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.stage{position:relative;min-height:440px;display:grid;place-items:end center}
+.big-yr{position:absolute;right:0;top:0;font-family:var(--f-num);font-weight:100;font-size:clamp(110px,15vw,210px);line-height:.8;color:rgba(255,255,255,.12);letter-spacing:-.02em}
+.tree{position:relative;width:min(380px,90%);aspect-ratio:1/1}
+.fruit{position:absolute;width:var(--s);height:calc(var(--s)*.92);border-radius:50% 50% 47% 47%/56% 56% 44% 44%;
+  background:radial-gradient(circle at 34% 30%,#fff0d2 0 5%,#ffc46f 18%,#ff9630 42%,#ee7210 66%,#c4520a 94%);
+  box-shadow:inset -14px -18px 32px rgba(150,50,0,.35),inset 8px 10px 20px rgba(255,255,255,.3),0 24px 30px -16px rgba(0,0,0,.5)}
+.fruit::before{content:"";position:absolute;left:50%;top:-11%;transform:translateX(-50%);width:32%;height:26%;border-radius:50% 50% 40% 40%;background:radial-gradient(circle at 40% 35%,#ffcf8f,#ff9630 55%,#d9640e)}
+.fruit::after{content:"";position:absolute;left:55%;top:-20%;width:36%;height:17%;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#86d39d,#2f7a49);transform:rotate(-20deg)}
+.bob{animation:bob 6s ease-in-out infinite}.bob2{animation:bob 7s ease-in-out -2s infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+/* 돌담 (basalt wall) */
+.dolldam{height:64px;position:relative;z-index:1;
+  background:
+   radial-gradient(ellipse 34px 20px at 30px 34px,#3c3f3d 92%,transparent 96%),
+   radial-gradient(ellipse 28px 18px at 92px 22px,#2f3231 92%,transparent 96%),
+   radial-gradient(ellipse 38px 22px at 150px 40px,#353837 92%,transparent 96%),
+   radial-gradient(ellipse 26px 17px at 206px 20px,#424544 92%,transparent 96%),
+   radial-gradient(ellipse 32px 20px at 254px 42px,#2c2e2d 92%,transparent 96%),
+   radial-gradient(circle 2px at 40px 30px,#1b1c1c 90%,transparent),radial-gradient(circle 2px at 160px 36px,#1b1c1c 90%,transparent),
+   #222423;background-size:280px 64px}
+.hero .note{position:absolute;left:0;bottom:12px;font-size:12px;color:#a9bfb0;font-family:var(--f-num);letter-spacing:.14em;font-weight:800}
+
+/* summary strip */
+.facts{background:var(--tang);color:#fff}
+.facts .in{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding-block:0}
+.fact{padding:30px 24px 30px 0;display:flex;flex-direction:column;gap:8px;border-right:1px solid rgba(255,255,255,.35)}
+.fact+.fact{padding-left:24px}.fact:last-child{border-right:0}
+.fact .n{font-family:var(--f-num);font-weight:100;font-size:56px;line-height:.85}
+.fact h3{font-family:var(--f-head);font-weight:900;font-size:18px}
+.fact p{font-size:13.8px;color:#fff3e6}
+
+/* sections */
+.sec{padding-block:clamp(56px,8vw,110px);scroll-margin-top:56px}
+.sec.alt{background:var(--blossom)}
+.sec.sea{background:var(--sea)}
+.sec.dark{background:var(--basalt);color:#eef0ec}
+.grid{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.idx{position:sticky;top:90px;align-self:start;display:flex;flex-direction:column;gap:10px}
+.idx .no{font-family:var(--f-num);font-weight:100;font-size:clamp(96px,11vw,150px);line-height:.78;letter-spacing:-.03em}
+.idx .lab{font-family:var(--f-num);font-weight:800;letter-spacing:.2em;font-size:13px;text-transform:uppercase;color:var(--leaf)}
+.dark .idx .lab{color:var(--tang)}
+.sec h2{font-family:var(--f-head);font-weight:900;font-size:clamp(30px,4.4vw,52px);line-height:1.15;letter-spacing:-.01em}
+.sec h2 em{font-style:normal;color:var(--tang)}
+.deck{font-size:clamp(16px,1.6vw,18px);color:var(--muted);max-width:60ch;margin-top:16px}
+.dark .deck{color:#b9c0ba}
+.body{display:flex;flex-direction:column;gap:clamp(36px,5vw,64px)}
+.block{display:flex;flex-direction:column;gap:18px}
+.block-h{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1.5px solid var(--ink)}
+.dark .block-h{border-color:#eef0ec}
+.block-h .k{font-family:var(--f-num);font-weight:300;font-size:34px;line-height:1;color:var(--tang)}
+.block-h h3{font-family:var(--f-head);font-weight:700;font-size:clamp(19px,2vw,23px)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
+.cols > *{min-width:0}
+.cols p+p{margin-top:12px}
+.pull{font-family:var(--f-head);font-weight:900;font-size:clamp(28px,4vw,46px);line-height:1.25;color:var(--leaf-deep);display:flex;gap:18px;align-items:flex-start}
+.pull span{color:var(--tang)}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dark .list li{border-color:#4a4e4b}
+.list li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--tang);margin-top:8px;box-shadow:0 0 0 4px var(--tang-soft)}
+.list b{display:block;font-family:var(--f-head);font-weight:700}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.trio div{padding:22px 20px;display:flex;flex-direction:column;gap:8px;border-right:1px solid var(--line)}
+.trio div:first-child{padding-left:0}.trio div:last-child{border-right:0}
+.trio .x{font-family:var(--f-num);font-weight:800;font-size:13px;letter-spacing:.16em;color:var(--tang)}
+.trio h4{font-family:var(--f-head);font-weight:900;font-size:22px}
+.trio p{font-size:14px;color:var(--muted)}
+
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:16px 14px;border-bottom:1px solid var(--line)}
+th{font-family:var(--f-num);font-weight:800;letter-spacing:.12em;font-size:13px;text-transform:uppercase;color:var(--leaf);border-bottom:1.5px solid var(--ink)}
+td.hl{color:var(--tang);font-weight:700}
+.book{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:center;background:var(--tang-soft);padding:22px;border-radius:2px}
+.cover{aspect-ratio:3/4;background:var(--leaf);color:#fff;padding:12px;display:flex;flex-direction:column;justify-content:space-between;font-family:var(--f-head);font-weight:900;font-size:13px;line-height:1.3;box-shadow:6px 6px 0 var(--leaf-deep)}
+.cover small{font-weight:500;font-size:10px;opacity:.8}
+
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.flow div{padding:20px 18px 20px 0;border-top:3px solid var(--leaf);display:flex;flex-direction:column;gap:8px;position:relative}
+.flow div+div{padding-left:18px}
+.flow div:last-child{border-color:var(--tang)}
+.flow .n{font-family:var(--f-num);font-weight:100;font-size:62px;line-height:.85;color:var(--leaf)}
+.flow div:last-child .n{color:var(--tang)}
+.flow h4{font-family:var(--f-head);font-weight:700;font-size:16px}
+.flow p{font-size:13.8px;color:var(--muted)}
+.price{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--leaf-deep);color:#fff;padding:30px clamp(20px,3vw,36px)}
+.price .v{font-family:var(--f-num);font-weight:900;font-size:clamp(60px,9vw,108px);line-height:.85;color:var(--tang);font-variant-numeric:tabular-nums}
+.price .v small{font-family:var(--f-head);font-size:.3em;color:#fff;margin-left:6px}
+.price p{color:#cfdcd2;font-size:14.5px}
+.price .kicker{color:var(--tang-soft)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.three div{display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:1px solid var(--ink)}
+.three h4{font-family:var(--f-head);font-weight:700;font-size:16.5px}
+.three p{font-size:14px;color:var(--muted)}
+
+/* bio */
+.months{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.months div{background:#fff;padding:18px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--leaf)}
+.months div:last-child{border-color:var(--tang);background:var(--tang-soft)}
+.months .m{font-family:var(--f-num);font-weight:100;font-size:56px;line-height:.85}
+.months .m small{font-family:var(--f-head);font-weight:700;font-size:15px}
+.months b{font-family:var(--f-head)}
+.months p{font-size:13.5px;color:var(--muted)}
+.photos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:12px}
+.ph{min-height:200px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+  background:repeating-linear-gradient(135deg,var(--c1) 0 12px,var(--c2) 12px 24px);border:1.5px dashed rgba(29,36,32,.3)}
+.ph.tall{grid-row:span 2;min-height:420px}
+.ph .lbl{align-self:flex-start;background:var(--ink);color:#fff;font-family:var(--f-num);font-weight:800;letter-spacing:.12em;font-size:12px;padding:4px 10px}
+.ph p{background:rgba(255,255,255,.92);padding:10px 12px;font-size:13px;font-weight:500}
+.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:0;text-align:center}
+.loop div{padding:18px 10px;border:1.5px solid var(--leaf);margin-left:-1.5px;font-family:var(--f-head);font-weight:700;font-size:14.5px;background:#fff}
+.loop div:first-child{margin-left:0;border-radius:999px 0 0 999px}
+.loop div:last-child{border-radius:0 999px 999px 0;background:var(--tang);border-color:var(--tang);color:#fff}
+
+/* awards (dark basalt) */
+.slam{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.slam div{border:1px solid #5a5e5b;padding:22px 18px;display:flex;flex-direction:column;gap:20px;min-height:160px;justify-content:space-between}
+.slam .y{font-family:var(--f-num);font-weight:100;font-size:52px;line-height:.85;color:var(--tang)}
+.slam b{font-family:var(--f-head);font-weight:900;font-size:19px;line-height:1.3}
+.slam div:last-child{background:var(--tang);border-color:var(--tang)}
+.slam div:last-child .y{color:#fff}
+.lineage{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #5a5e5b;border-bottom:1px solid #5a5e5b}
+.lineage div{flex:1 1 150px;padding:14px 16px 14px 0;font-size:14px;color:#b9c0ba}
+.lineage .y{display:block;font-family:var(--f-num);font-weight:800;font-size:22px;color:#eef0ec}
+.lineage div:last-child{color:var(--tang-soft)}
+.lineage div:last-child .y{color:var(--tang)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,1.2fr);gap:20px;padding:16px 0;border-bottom:1px solid #4a4e4b;align-items:baseline}
+.tl .y{font-family:var(--f-num);font-weight:300;font-size:32px;line-height:1;color:#eef0ec;font-variant-numeric:tabular-nums}
+.tl b{font-family:var(--f-head);font-weight:700}
+.tl p{font-size:13.8px;color:#a9b0aa}
+.tl li.top .y,.tl li.top b{color:var(--tang)}
+
+/* community */
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cards2 > div{background:#fff;padding:26px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:700;padding:5px 12px;border:1px solid var(--leaf);border-radius:999px;color:var(--leaf)}
+
+/* produce */
+.produce-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.prod{background:#fff;display:flex;flex-direction:column;min-width:0}
+.prod .stage2{position:relative;height:190px;display:grid;place-items:center;background:var(--bgc,var(--tang-soft))}
+.prod .stage2::after{content:"";position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:46%;height:12px;border-radius:50%;background:rgba(60,30,10,.16);filter:blur(4px)}
+.prod .stage2 .fruit{position:relative;z-index:1}
+.prod .tagn{position:absolute;left:12px;top:12px;font-family:var(--f-num);font-weight:800;letter-spacing:.14em;font-size:12px;background:#fff;padding:3px 9px}
+.prod .txt{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.prod h3{font-family:var(--f-head);font-weight:900;font-size:22px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.prod h3 small{font-family:var(--f-num);font-weight:800;letter-spacing:.12em;font-size:12px;color:var(--leaf)}
+.prod p{font-size:13.8px;color:var(--muted)}
+.prod dl{margin:auto 0 0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.prod dl div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.prod dt{color:var(--muted)}
+.prod dd{margin:0;font-weight:700}
+.prod dd.tbd{color:var(--tang)}
+.prod .btn{margin-top:6px;justify-content:center;color:var(--leaf-deep);padding:10px 16px}
+.fruit.cheon{border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff3d8 0 5%,#ffcf7a 18%,#ffa63a 44%,#f08518 70%,#cf6410 95%)}
+.fruit.cheon::before{width:18%;height:12%;top:-4%}
+.fruit.red{height:calc(var(--s)*.8);border-radius:50%/52%;background:radial-gradient(circle at 34% 30%,#ffd9c4 0 5%,#ff9a6a 18%,#f2602a 44%,#d9431a 70%,#a82e10 95%)}
+.fruit.red::before{display:none}
+.fruit.red::after{top:-12%;left:50%}
+.fruit.nogi{height:calc(var(--s)*.84);border-radius:50%/52%;background:radial-gradient(circle at 34% 30%,#fff2cc 0 5%,#ffd166 18%,#ffae2e 44%,#f28c12 72%,#c96a0a 95%)}
+.fruit.nogi::before{display:none}
+.fruit.nogi::after{top:-10%;left:48%}
+.season{overflow-x:auto}
+.season table{min-width:560px}
+.season th,.season td{text-align:center;padding:10px 6px}
+.season th:first-child,.season td:first-child{text-align:left;padding-left:0;width:110px}
+.season td.on{background:var(--tang);}
+.season td.on.lite{background:var(--tang-soft)}
+.season tbody td:not(:first-child){border-left:2px solid var(--blossom)}
+.season .leg{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
+.season .leg i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle;background:var(--tang)}
+.season .leg i.lite{background:var(--tang-soft)}
+.promise{display:flex;flex-wrap:wrap;gap:8px}
+.promise span{border:1.5px solid var(--leaf-deep);border-radius:999px;padding:6px 14px;font-weight:700;font-size:13.5px;background:#fff}
+.notice{font-size:12.5px;color:var(--muted);border-left:3px solid var(--tang);padding-left:12px}
+@media (max-width:1000px){.produce-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.produce-grid{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--tang);color:#fff}
+.contact .grid{align-items:start}
+.contact .idx .lab{color:#fff}
+.contact h2 em{color:var(--leaf-deep)}
+.info{display:flex;flex-direction:column;margin-top:24px;border-top:1.5px solid #fff}
+.info div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.45);font-size:15px}
+.info dt{font-family:var(--f-num);font-weight:800;letter-spacing:.14em;font-size:13px;text-transform:uppercase;color:#fff1e2;padding-top:3px}
+.info dd{margin:0;font-weight:700}
+.copy{border:0;background:#fff;color:var(--tang);font:inherit;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;cursor:pointer;margin-left:6px}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.feats div{background:rgba(255,255,255,.16);padding:14px 16px;font-weight:700;font-size:14px}
+.contact .btn.fill{background:var(--leaf-deep);border-color:var(--leaf-deep)}
+footer{background:var(--leaf-deep);color:#a9bfb0;font-size:12.5px}
+footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-block:22px}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;background:var(--leaf-deep);
+  padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.dock a{flex:1;justify-content:center;color:#fff}
+
+@media (max-width:900px){
+  .hero .in{grid-template-columns:1fr}
+  .stage{min-height:300px}
+  .facts .in{grid-template-columns:1fr}
+  .fact,.fact+.fact{padding:22px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.35)}
+  .fact:last-child{border-bottom:0}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .idx{position:static;flex-direction:row;align-items:flex-end;gap:16px}
+  .idx .no{font-size:88px}
+  .cols,.cards2{grid-template-columns:1fr}
+  .trio,.three{grid-template-columns:1fr}
+  .trio div,.trio div:first-child{padding:18px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .trio div:last-child{border-bottom:0}
+  .flow,.months,.slam{grid-template-columns:1fr 1fr}
+  .flow div,.flow div+div{padding:18px 12px 18px 0}
+  .photos{grid-template-columns:1fr}.ph.tall{grid-row:auto;min-height:240px}
+  .loop{grid-template-columns:1fr 1fr;gap:8px}
+  .loop div,.loop div:first-child,.loop div:last-child{border-radius:999px;margin-left:0}
+  .tl li{grid-template-columns:72px minmax(0,1fr)}
+  .tl li p{grid-column:2}
+  .dock{display:flex}
+  .bar .call{display:none}
+}
+@media (max-width:480px){
+  .flow,.months,.slam,.feats{grid-template-columns:1fr}
+  .price,.book{grid-template-columns:1fr}
+  .book .cover{width:110px}
+  .info div{grid-template-columns:92px minmax(0,1fr)}
+  .loop{grid-template-columns:1fr}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="slice" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <g stroke="currentColor" stroke-width="1.2">
+        <line x1="50" y1="50" x2="50" y2="12"/><line x1="50" y1="50" x2="77" y2="23"/><line x1="50" y1="50" x2="88" y2="50"/><line x1="50" y1="50" x2="77" y2="77"/>
+        <line x1="50" y1="50" x2="50" y2="88"/><line x1="50" y1="50" x2="23" y2="77"/><line x1="50" y1="50" x2="12" y2="50"/><line x1="50" y1="50" x2="23" y2="23"/>
+      </g>
+      <circle cx="50" cy="50" r="5" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="in">
+    <a class="logo" href="#top"><svg class="slice" style="--s:26px;color:var(--tang)"><use href="#slice"/></svg>샛별한라봉농장</a>
+    <nav aria-label="섹션"><a href="#about">ABOUT</a><a href="#tech">TECHNOLOGY</a><a href="#bio">GREEN BIO</a><a href="#awards">AWARDS</a><a href="#edu">COMMUNITY</a><a href="#produce">OUR CITRUS</a><a href="#contact">CONTACT</a></nav>
+    <a class="call" href="tel:01036991473">☎ 010-3699-1473</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="소개">
+  <div class="in">
+    <div>
+      <div class="kicker">Hyodon, Seogwipo · Jeju Citrus Master</div>
+      <div class="tit"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg>2021 대한민국 최고 농업기술 명인 · 국가지정 농업마이스터</div>
+      <h1>김종우<span>.</span></h1>
+      <div class="role">샛별한라봉농장 대표</div>
+      <p class="slogan"><b>첨단 IT 데이터</b> 기반의 스마트농업과 재배 기술 혁신으로 <b>제주 감귤 산업</b>의 새로운 고부가가치 미래를 엽니다.</p>
+      <div class="btns">
+        <a class="btn fill" href="#contact">농장 안내 · 문의</a>
+        <a class="btn" href="#produce">생산 과수 보기</a>
+      </div>
+    </div>
+    <div class="stage">
+      <span class="big-yr" aria-hidden="true">2021</span>
+      <div class="tree" aria-hidden="true">
+        <svg viewBox="0 0 380 380" width="100%" height="100%" style="position:absolute;inset:0">
+          <path d="M0 330 L70 300 L130 250 L190 214 L250 250 L310 296 L380 330" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="1.5"/>
+          <text x="190" y="204" fill="rgba(255,255,255,.45)" font-size="10" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" letter-spacing="3">HALLASAN 1,947m</text>
+          <g fill="#3f8a57"><ellipse cx="90" cy="110" rx="34" ry="14" transform="rotate(-30 90 110)"/><ellipse cx="300" cy="90" rx="38" ry="15" transform="rotate(25 300 90)"/><ellipse cx="250" cy="200" rx="30" ry="12" transform="rotate(-15 250 200)"/><ellipse cx="60" cy="230" rx="28" ry="11" transform="rotate(20 60 230)"/></g>
+          <g fill="#2f6a42"><ellipse cx="160" cy="70" rx="30" ry="12" transform="rotate(10 160 70)"/><ellipse cx="320" cy="170" rx="26" ry="10" transform="rotate(-35 320 170)"/></g>
+        </svg>
+        <div class="fruit bob" style="--s:170px;left:26%;top:26%"></div>
+        <div class="fruit bob2" style="--s:96px;left:66%;top:12%"></div>
+        <div class="fruit" style="--s:70px;left:8%;top:58%"></div>
+        <svg class="slice" style="--s:90px;position:absolute;right:2%;bottom:10%;color:var(--tang-soft)"><use href="#slice"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="dolldam" aria-hidden="true"></div>
+</section>
+
+<section class="facts" aria-label="명인 프로필 요약">
+  <div class="in">
+    <div class="fact"><span class="n">01</span><h3>IT 대기업 출신 데이터 영농가</h3><p>1985년 공과대학 졸업, 현대전자(현 SK하이닉스) 부장. IT 엔지니어링 역량을 농업 현장에 융합했습니다.</p></div>
+    <div class="fact"><span class="n">02</span><h3>제주 과수 분야 최초의 명인</h3><p>2002년 귀향 후 과학적·실증적 영농 체계를 개척해 제주 과수 최초 '대한민국 최고 농업기술 명인'에 올랐습니다.</p></div>
+    <div class="fact"><span class="n">03</span><h3>6차산업 · 그린바이오 R&amp;D 리더</h3><p>토양피복 공정 개선, RFID·앱 품질 관리, 감귤박 자원화 R&amp;D로 지역 농가와 함께 성장합니다.</p></div>
+  </div>
+</section>
+
+<!-- 01 -->
+<section class="sec" id="about">
+  <div class="in grid">
+    <div class="idx"><span class="no">01</span><span class="lab">About &amp; Vision</span></div>
+    <div class="body">
+      <div>
+        <h2>공학자의 눈으로 다시 일군 <em>효돈의 귤밭</em></h2>
+        <p class="deck">현대전자 부장에서 서귀포 효돈동 농부로. 2002년의 귀향은 경험 대신 데이터로 귤을 키우는 실험의 시작이었습니다.</p>
+      </div>
+      <div class="cols">
+        <p>공학 전공자로 IT 대기업 현대전자(현 SK하이닉스)에서 부장으로 재직하던 김종우 명인은, 2002년 고향인 제주특별자치도 서귀포시 효돈동으로 돌아와 본격적인 영농의 길에 들어섰습니다.</p>
+        <p>경험 의존형 관행 농법에서 벗어나기 위해 귀농 초기부터 서귀포농업기술센터와 감귤연구소를 수차례 찾았고, 해외 선진 영농 문헌과 학술 자료를 깊이 탐구해 과학적 분석과 데이터 실증에 기반한 시스템을 농장에 적용했습니다.</p>
+      </div>
+      <div class="block">
+        <p class="pull"><svg class="slice" style="--s:56px;color:var(--tang);margin-top:6px"><use href="#slice"/></svg><span style="color:inherit">“양보다 <span>고품질</span>,<br>관행 탈피와 발상의 전환”</span></p>
+        <ul class="list">
+          <li><div><b>시장 환경의 변화와 대응</b>내륙으로의 재배지 확대와 전국적 생산량 증가로 가격 하락 위험이 커지는 가운데, 생산량 확대 중심 전통 농법의 한계를 간파했습니다.</div></li>
+          <li><div><b>혁신과 차별화를 통한 부가가치 창출</b>"단순 생산만으로는 부가가치를 높일 수 없다"는 진단 아래 발상의 전환과 차별화된 품질 경쟁력 확보를 꾸준히 실천해 왔습니다.</div></li>
+          <li><div><b>제주 감귤 2조 원 시대 제안</b>모든 농가가 고품질 생산체계를 갖추고 간벌 같은 필수 과제를 과감히 실천한다면 제주 감귤 산업 전체의 가치를 크게 높일 수 있다고 제안합니다.</div></li>
+        </ul>
+      </div>
+      <div class="block">
+        <div class="block-h"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg><h3>소비자 신뢰를 지키는 세 가지 원칙</h3></div>
+        <div class="trio">
+          <div><span class="x">NO FORCED COLOR</span><h4>강제착색 금지</h4><p>인위적인 화학·열 처리 없이 자연 상태에서 완숙된 과실만 수확합니다.</p></div>
+          <div><span class="x">NO WAX</span><h4>왁스코팅 배제</h4><p>인공 왁스를 입히지 않고 자연 그대로의 신선도를 지킵니다.</p></div>
+          <div><span class="x">NO SUBSTANDARD</span><h4>비상품 출하 근절</h4><p>데이터 기반 당도 선별로 규격 외 과실의 유통을 전면 차단합니다.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="sec alt" id="tech">
+  <div class="in grid">
+    <div class="idx"><span class="no">02</span><span class="lab">Core Technology</span></div>
+    <div class="body">
+      <div>
+        <h2>귤밭에 들인 <em>엔지니어링</em></h2>
+        <p class="deck">직접 개선·개발하고 현장에 보급한 대표 영농 기술과 IT·ICT 융복합 스마트팜 시스템입니다.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-h"><span class="k">A</span><h3>타이벡(다공질 필름) 토양피복 재배 혁신</h3></div>
+        <div class="cols">
+          <p>방수와 통기성을 함께 갖춘 건축용 다공질 필름 '타이벡'을 <b>제주 최초로</b> 과수원 토양 피복에 도입하고, 피복 효과를 극대화하도록 과수원 구조를 대대적으로 바꿨습니다.</p>
+          <ul class="list" style="margin-top:-14px">
+            <li><div><b>간벌 작업</b>나무 간격을 넓혀 개체별 일조량 확보.</div></li>
+            <li><div><b>방풍수 제거 · 성목 이식</b>일조를 가리는 방풍수를 없애고 성목을 규격에 맞춰 이식.</div></li>
+            <li><div><b>높은 이랑 형성</b>배수를 높여 당도를 올리고, 반사광이 하단 과실까지 고르게 닿도록 조성.</div></li>
+          </ul>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>구분</th><th>기존 관행 방식</th><th>김종우 명인 개선 방식</th><th>개선 성과 및 경제적 효과</th></tr></thead>
+            <tbody><tr><td><b>피복재배 고정 방식</b></td><td>U자형 핀 고정</td><td class="hl">주름관에 클립형 부착</td><td>· 피복 작업 시간 및 인력 대폭 단축<br>· 피복 시기를 앞당겨 감귤 품질 향상<br>· 피복재 훼손 방지로 경영비 절감</td></tr></tbody>
+          </table>
+        </div>
+        <div class="book">
+          <div class="cover">타이벡 활용<br>감귤재배<br>지침서<small>김종우 지음</small></div>
+          <div><h4 style="font-family:var(--f-head);font-weight:900;font-size:19px">『타이벡 활용 감귤재배지침서』 집필 · 무료 보급</h4><p style="margin-top:8px">타이벡 농법의 이론적 배경, 과수원 환경 개선 요령, 필름 설치와 유지관리 지침을 직접 정리해 무료로 나누며 지역 농가의 기술 평준화에 기여했습니다.</p></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-h"><span class="k">B</span><h3>RFID 및 IT 데이터 기반 품질·생육 관리</h3></div>
+        <p>나무마다 반도체 칩 RFID 태그를 달고, 비파괴 당도 데이터와 스마트폰 앱을 연동한 정밀 관리 시스템을 구축했습니다.</p>
+        <div class="flow">
+          <div><span class="n">1</span><h4>나무별 RFID 태그</h4><p>관수량, 비료 투입 이력, 생장 데이터를 나무별로 고유 관리.</p></div>
+          <div><span class="n">2</span><h4>비파괴 당도 측정</h4><p>휴대용 당도계로 과실 훼손 없이 개체별 당도를 실시간 측정.</p></div>
+          <div><span class="n">3</span><h4>스마트폰 앱 연동</h4><p>당도·생육 데이터를 태그 및 앱과 실시간 연동해 데이터베이스 구축.</p></div>
+          <div><span class="n">4</span><h4>최적 과실 선별 수확</h4><p>앱으로 나무별 품질을 최종 확인하고 최상급 완숙 과실만 수확.</p></div>
+        </div>
+        <div class="price">
+          <div class="v">58,000<small>원</small></div>
+          <div><div class="kicker">가락동 농산물 도매시장 · 역대 최고가</div><p style="margin-top:8px">데이터 기반 당도 관리로 <b style="color:#fff">2번과 감귤 10kg 1상자 5만 8,000원</b>, 역대 최고가를 경신하며 기술의 경제적 가치를 시장에서 입증했습니다.</p></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-h"><span class="k">C</span><h3>디지털 영농 및 스마트팜 실증 현황</h3></div>
+        <div class="three">
+          <div><h4>앱 기반 하우스 원격 제어</h4><p>온도·관수·차단막을 센서로 감지하고, 설정 범위를 벗어나면 알람을 보내 앱 하나로 차단막과 관수를 원격 제어합니다.</p></div>
+          <div><h4>병해충 자동 진단 앱 공동 개발</h4><p>병해충 발생 상황을 데이터로 진단하고 맞춤형 방제법을 안내하는 앱을 공동 개발하고 있습니다.</p></div>
+          <div><h4>지능형 영농서비스플랫폼 실증</h4><p>제주대학교·제주테크노파크(JTP)·㈜제우스 농산업 DX 컨소시엄과 토양수분·관비 자동화 실증 및 유통 구조 개선 플랫폼 개발에 협력합니다.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="sec sea" id="bio">
+  <div class="in grid">
+    <div class="idx"><span class="no">03</span><span class="lab">Green Bio &amp; R&amp;D</span></div>
+    <div class="body">
+      <div>
+        <h2>떨어진 귤 한 알도 <em>자원으로</em></h2>
+        <p class="deck">버려지는 감귤 부산물의 자원화 연구와 친환경 미생물 농자재 실증으로 지속 가능한 그린바이오 6차산업 모델을 세웁니다.</p>
+      </div>
+      <div class="cards2">
+        <div><span class="kicker" style="color:var(--leaf)">Patent</span><h3 style="font-family:var(--f-head);font-weight:900;font-size:21px">감귤박 활용 활성탄 제조기술</h3><p>감귤 껍질 처리 과정의 환경오염 문제를 해결하고 농가의 새 소득원을 만들기 위해 직접 개발하고 특허 등록을 마쳤습니다. 버려지던 부산물을 고부가가치 활성탄 소재로 바꿉니다.</p></div>
+        <div><span class="kicker" style="color:var(--leaf)">Field Trial</span><h3 style="font-family:var(--f-head);font-weight:900;font-size:21px">미생물 비료 '귤꽃나무' 실증 연구</h3><p>주은바이오의 미생물 비료 '귤꽃나무' 실용성 검증을 위해 감귤사랑동호회 회원 농가 15곳과 노지감귤·한라봉·천혜향·레드향 생육 개선 실증의 연구 리더 및 기술 자문을 맡고 있습니다. 대조군과 실험군을 50:50으로 설정하고 관주 시비와 엽면 시비를 병행합니다.</p></div>
+      </div>
+      <div class="block">
+        <div class="block-h"><svg class="slice" style="--s:30px;color:var(--leaf)"><use href="#slice"/></svg><h3>생육 단계별 데이터 검증</h3></div>
+        <div class="months">
+          <div><span class="m">4<small>월</small></span><b>봄순 발아기</b><p>발아 상태 및 초기 생육 관찰</p></div>
+          <div><span class="m">5<small>월</small></span><b>꽃눈 개화기</b><p>개화량 및 세력 점검</p></div>
+          <div><span class="m">6<small>월</small></span><b>초기 착과기</b><p>착과율 및 초기 과실 상태 측정</p></div>
+          <div><span class="m">11<small>월</small></span><b>수확 · 평가기</b><p>당도 상승폭, 열과·낙과 피해 최소화율, 최종 수확량 평가</p></div>
+        </div>
+      </div>
+      <div class="photos">
+        <div class="ph tall" style="--c1:#e4f3f2;--c2:#d6ecea"><span class="lbl">SOURCE_IMAGE_1</span><p>하우스 재배지 내 귤꽃나무 미생물 액상비료 제품 용기 현장 사진</p></div>
+        <div class="ph" style="--c1:#fff0dc;--c2:#ffe5c6"><span class="lbl">SOURCE_IMAGE_2</span><p>친환경 감귤박 가공 사료 제품 사진</p></div>
+        <div class="ph" style="--c1:#eef1ea;--c2:#e2e7dd"><span class="lbl">SOURCE_IMAGE_3</span><p>농가 및 관련 사업장 건물 외부 전경</p></div>
+      </div>
+      <div class="block">
+        <div class="block-h"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg><h3>제주형 순환농업 · 그린바이오 비전</h3></div>
+        <div class="loop" aria-label="순환 구조">
+          <div>낙과·비상품 감귤 매입</div><div>미생물 비료로 자원화</div><div>농가에 보상·환원</div><div>고품질 만감류 생산</div>
+        </div>
+        <p>제주 전역의 감귤 부산물을 자원화해 고품질 만감류를 생산하고 농가 소득을 높이는 '제주형 순환농업 및 그린바이오 산업 모델'의 현장 안착을 목표로 합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="sec dark" id="awards">
+  <div class="in grid">
+    <div class="idx"><span class="no">04</span><span class="lab">Awards &amp; Honors</span></div>
+    <div class="body">
+      <div>
+        <h2>제주 농업 최초의 <em>그랜드슬램</em></h2>
+        <p class="deck">새농민상, 농업마이스터, 신지식농업인, 최고 농업기술 명인. 농업계 핵심 4대 상훈·자격 인증을 모두 획득했습니다.</p>
+      </div>
+      <div class="slam">
+        <div><span class="y">2009</span><b>새농민상</b></div>
+        <div><span class="y">2013</span><b>농업마이스터</b></div>
+        <div><span class="y">2019</span><b>신지식농업인</b></div>
+        <div><span class="y">2021</span><b>최고 농업기술 명인</b></div>
+      </div>
+      <div class="block">
+        <div class="block-h"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg><h3>제주 4번째 명인 · 과수 분야 제주 최초</h3></div>
+        <div class="lineage">
+          <div><span class="y">2009</span>이기승 · 특작</div>
+          <div><span class="y">2013</span>이규길 · 식량</div>
+          <div><span class="y">2019</span>김형신 · 채소</div>
+          <div><span class="y">2021</span>김종우 · 과수</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="block-h"><h3>연도별 포상 및 주요 마일스톤</h3></div>
+        <ol class="tl">
+          <li><span class="y">2009</span><b>농협중앙회 '새농민상'</b><p>제50회 새농민상 본상 · 선진 영농 기술 도입 및 지역 농업 발전 기여</p></li>
+          <li><span class="y">2010</span><b>농촌진흥청 초고품질 과실 품질평가 우수상</b><p>비파괴 당도 관리 및 고품질 감귤 생산 기술력 인정</p></li>
+          <li><span class="y">2010</span><b>국무총리 표창</b><p>과수 산업 경쟁력 강화 및 농가 소득 증대 공로</p></li>
+          <li><span class="y">2011</span><b>농림수산식품부 탑푸르트 단지 최우수</b><p>최고 품질 과실 생산 단지 조성 및 운영 우수성 입증</p></li>
+          <li><span class="y">2013</span><b>농림축산식품부 국가지정 농업마이스터</b><p>과수 분야 최고 수준의 재배 기술 및 영농 지도 역량 검증</p></li>
+          <li><span class="y">2013</span><b>농림축산식품부 장관 표창</b><p>농림축산식품산업 발전 및 농가 소득 향상 기여</p></li>
+          <li><span class="y">2017</span><b>제주특별자치도지사 '농업인상'</b><p>감귤 부문 지역 농업 발전 및 기술 보급 유공</p></li>
+          <li><span class="y">2019</span><b>농림축산식품부 신지식농업인</b><p>IT 융합 농법 개발 및 타이벡 피복 고정방식 개선 등 기술 혁신 인정</p></li>
+          <li><span class="y">2020</span><b>농촌진흥청장 표창</b><p>농촌진흥사업 발전 및 선진 농업기술 확산 기여</p></li>
+          <li class="top"><span class="y">2021</span><b>대한민국 최고 농업기술 명인</b><p>농촌진흥청 · 과수 부문 (제주 과수 최초, 제주 전체 4번째) · 인증패, 상금 500만 원, 핸드프린팅 동판</p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="sec" id="edu">
+  <div class="in grid">
+    <div class="idx"><span class="no">05</span><span class="lab">Education &amp; Community</span></div>
+    <div class="body">
+      <div>
+        <h2>성공도 실패도 <em>함께 나누는</em> 농업</h2>
+        <p class="deck">마이스터이자 명인으로서 쌓은 데이터와 노하우를 청년 창업농과 지역 농가에 돌려줍니다.</p>
+      </div>
+      <div class="cards2">
+        <div style="background:var(--blossom)">
+          <span class="kicker" style="color:var(--leaf)">Since 2009</span>
+          <h3 style="font-family:var(--f-head);font-weight:900;font-size:21px">감귤사랑동호회 운영</h3>
+          <p>명인이 주도해 결성한 농업인 기술 정보 교류 커뮤니티입니다. 공식 웹사이트와 정기 현장 모임을 함께 운영하며 고품질 재배 기술, 농가 맞춤형 교육, 병해충 예찰 정보를 나눕니다. 성공 노하우는 물론 시행착오와 실패 사례까지 투명하게 공유합니다.</p>
+          <a class="btn" style="align-self:flex-start;color:var(--leaf)" href="http://gamgyul.kr" target="_blank" rel="noopener">gamgyul.kr ↗</a>
+        </div>
+        <div style="background:var(--blossom)">
+          <span class="kicker" style="color:var(--leaf)">Lectures</span>
+          <h3 style="font-family:var(--f-head);font-weight:900;font-size:21px">영농 기술 강연 및 교육</h3>
+          <div class="chips"><span class="chip">제주대학교</span><span class="chip">농협</span><span class="chip">서귀포농업기술센터</span><span class="chip">농업성공대학</span></div>
+          <p><b>"발상의 전환으로 내 농장의 경쟁력 키우기"</b> 등 관행 탈피와 데이터 영농을 주제로 다수의 특강을 진행했습니다. 개인 유튜브 채널로 감귤류 재배 기술과 스마트팜 노하우를 전국 영농인에게 전합니다.</p>
+        </div>
+      </div>
+      <div class="block">
+        <div class="block-h"><h3>언론 및 공공 기여</h3></div>
+        <p>제민일보 비상임 논설위원 및 독자위원을 역임하며 지역 농업 정책의 방향과 농업인 권익 향상, 올바른 농업 언론 문화 조성에 기여했습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PRODUCE -->
+<section class="sec alt" id="produce">
+  <div class="in grid">
+    <div class="idx"><span class="no">06</span><span class="lab">Our Citrus</span></div>
+    <div class="body">
+      <div>
+        <h2>명인의 귤밭에서 <em>나는 과일</em></h2>
+        <p class="deck">타이벡 피복 재배와 RFID·비파괴 당도 선별을 거친 샛별한라봉농장의 만감류와 감귤입니다.</p>
+      </div>
+      <div class="promise" aria-label="품질 약속"><span>강제착색 없음</span><span>왁스코팅 없음</span><span>비파괴 당도 선별</span><span>비상품 출하 없음</span></div>
+      <div class="produce-grid">
+        <article class="prod">
+          <div class="stage2" style="--bgc:var(--tang-soft)"><span class="tagn">SIGNATURE</span><div class="fruit bob" style="--s:118px" aria-hidden="true"></div></div>
+          <div class="txt">
+            <h3>한라봉 <small>HALLABONG</small></h3>
+            <p>꼭지가 볼록 솟은 제주 대표 만감류. 농장 이름을 건 주력 품목으로, 진한 단맛과 향이 특징입니다.</p>
+            <dl><div><dt>출하</dt><dd>1월 ~ 3월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
+            <a class="btn" href="#contact">주문 문의</a>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="stage2" style="--bgc:#fff0c9"><span class="tagn">PREMIUM</span><div class="fruit cheon bob2" style="--s:108px" aria-hidden="true"></div></div>
+          <div class="txt">
+            <h3>천혜향 <small>CHEONHYEHYANG</small></h3>
+            <p>얇고 매끈한 껍질에 향이 진한 만감류. 과즙이 풍부하고 식감이 부드럽습니다.</p>
+            <dl><div><dt>출하</dt><dd>2월 ~ 3월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
+            <a class="btn" href="#contact">주문 문의</a>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="stage2" style="--bgc:var(--pink)"><span class="tagn">PREMIUM</span><div class="fruit red bob" style="--s:112px" aria-hidden="true"></div></div>
+          <div class="txt">
+            <h3>레드향 <small>REDHYANG</small></h3>
+            <p>붉은빛이 도는 껍질이 잘 벗겨지고, 알이 크고 단맛이 높은 겨울 만감류입니다.</p>
+            <dl><div><dt>출하</dt><dd>12월 ~ 2월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
+            <a class="btn" href="#contact">주문 문의</a>
+          </div>
+        </article>
+        <article class="prod">
+          <div class="stage2" style="--bgc:var(--sea)"><span class="tagn">CLASSIC</span><div class="fruit nogi bob2" style="--s:92px" aria-hidden="true"></div></div>
+          <div class="txt">
+            <h3>노지감귤 <small>MANDARIN</small></h3>
+            <p>효돈 햇볕과 바람 속에서 자란 제주 감귤. 가락시장 최고가를 기록한 당도 관리 기술이 적용됩니다.</p>
+            <dl><div><dt>출하</dt><dd>10월 ~ 1월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
+            <a class="btn" href="#contact">주문 문의</a>
+          </div>
+        </article>
+      </div>
+      <div class="block">
+        <div class="block-h"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg><h3>제철 달력</h3></div>
+        <div class="season">
+          <table>
+            <thead><tr><th>품목</th><th>10월</th><th>11월</th><th>12월</th><th>1월</th><th>2월</th><th>3월</th></tr></thead>
+            <tbody>
+              <tr><td><b>노지감귤</b></td><td class="on"></td><td class="on"></td><td class="on"></td><td class="on lite"></td><td></td><td></td></tr>
+              <tr><td><b>레드향</b></td><td></td><td></td><td class="on"></td><td class="on"></td><td class="on lite"></td><td></td></tr>
+              <tr><td><b>한라봉</b></td><td></td><td></td><td></td><td class="on"></td><td class="on"></td><td class="on"></td></tr>
+              <tr><td><b>천혜향</b></td><td></td><td></td><td></td><td></td><td class="on"></td><td class="on"></td></tr>
+            </tbody>
+          </table>
+          <div class="leg"><span><i></i>주 출하기</span><span><i class="lite"></i>작황에 따라 출하</span></div>
+        </div>
+        <p class="notice">출하 시기는 제주 만감류의 일반적인 시기를 기준으로 넣었습니다. 농장의 실제 출하 일정·규격·가격으로 바꿔 주세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="sec contact" id="contact">
+  <div class="in grid">
+    <div class="idx"><span class="no">07</span><span class="lab">Farm &amp; Contact</span></div>
+    <div class="body" style="gap:28px">
+      <div>
+        <h2>효돈 귤밭으로 <em>오세요</em></h2>
+        <dl class="info">
+          <div><dt>Farm</dt><dd>샛별한라봉농장</dd></div>
+          <div><dt>Owner</dt><dd>김종우 명인 · 2021 대한민국 최고 농업기술 명인 · 국가지정 농업마이스터</dd></div>
+          <div><dt>Address</dt><dd><span id="addr">제주특별자치도 서귀포시 효돈로 95 (효돈동)</span><button class="copy" id="copyAddr" type="button">주소 복사</button></dd></div>
+          <div><dt>Tel · Order</dt><dd><a id="tel" href="tel:01036991473" style="font-size:20px;text-decoration:none">010-3699-1473</a><button class="copy" id="copyTel" type="button">번호 복사</button></dd></div>
+          <div><dt>Community</dt><dd><a href="http://gamgyul.kr" target="_blank" rel="noopener">gamgyul.kr</a></dd></div>
+        </dl>
+        <div class="btns">
+          <a class="btn fill" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%ED%9A%A8%EB%8F%88%EB%A1%9C%2095" target="_blank" rel="noopener">네이버 지도 ↗</a>
+          <a class="btn" href="http://gamgyul.kr" target="_blank" rel="noopener">감귤사랑동호회 ↗</a>
+        </div>
+      </div>
+      <div class="feats">
+        <div>ICT 융복합 스마트팜 하우스 · 앱 원격 제어</div>
+        <div>타이벡 토양피복 기반 초고품질 감귤</div>
+        <div>한라봉 · 천혜향 · 레드향 프리미엄 만감류</div>
+        <div>RFID 품질 관리 · 바이오 농자재 실증 현장</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="dolldam" aria-hidden="true"></div>
+<footer><div class="in"><span>© 샛별한라봉농장 · 김종우 명인</span><span>B안 · Jeju Citrus Editorial</span></div></footer>
+
+<div class="dock">
+  <a class="btn fill" href="tel:01036991473">☎ 010-3699-1473</a>
+  <a class="btn" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%ED%9A%A8%EB%8F%88%EB%A1%9C%2095" target="_blank" rel="noopener">오시는 길</a>
+</div>
+
+<script>
+document.getElementById('copyAddr').addEventListener('click',function(e){
+  var el=document.getElementById('addr'),b=e.currentTarget;
+  function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);}
+  try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent='복사됨';setTimeout(function(){b.textContent='주소 복사'},1600)},sel)}catch(err){sel()}
+});
+document.getElementById('copyTel').addEventListener('click',function(e){
+  var el=document.getElementById('tel'),b=e.currentTarget;
+  function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);}
+  try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent='복사됨';setTimeout(function(){b.textContent='번호 복사'},1600)},sel)}catch(err){sel()}
+});
+</script>
+
+</body>
+</html>
