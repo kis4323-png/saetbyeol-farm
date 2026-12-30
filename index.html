@@ -37,10 +37,17 @@ h2,h3,h4{margin:0;text-wrap:balance}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--leaf-deep)}
 .bar .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-head);font-weight:700;font-size:14px}
-.bar nav{display:flex;gap:18px;font-family:var(--f-num);font-weight:800;letter-spacing:.08em;font-size:14px}
+.bar nav{display:flex;gap:20px;font-family:var(--f-head);font-weight:700;font-size:14px;white-space:nowrap}
+.menu-btn{display:none;min-height:44px;padding:0 18px;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;background:none;color:#fff;font:700 14px var(--f-head);cursor:pointer}
 .bar nav a{text-decoration:none;opacity:.8}.bar nav a:hover{opacity:1;color:var(--tang-soft)}
 .bar .call{background:var(--tang);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px;white-space:nowrap}
-@media (max-width:900px){.bar nav{display:none}}
+@media (max-width:1000px){.bar .call{display:none}}
+@media (max-width:900px){
+  .menu-btn{display:block}
+  .bar nav{display:none;position:absolute;left:0;right:0;top:100%;grid-template-columns:1fr 1fr;gap:0 16px;padding:8px 16px 16px;background:var(--leaf-deep);box-shadow:0 14px 20px -12px rgba(0,0,0,.5)}
+  .bar nav.open{display:grid}
+  .bar nav a{opacity:1;font-size:16px;padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.18)}
+}
 
 /* citrus slice ring */
 .slice{width:var(--s,48px);height:var(--s,48px);flex:none;display:block}
@@ -240,6 +247,30 @@ td.hl{color:var(--tang);font-weight:700}
 @media (max-width:1000px){.produce-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.produce-grid{grid-template-columns:1fr}}
 
+/* video */
+.vids{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px 24px;align-items:start}
+.vid{min-width:0;display:flex;flex-direction:column;gap:12px}
+.vid.lead{grid-row:span 2;gap:18px}
+.screen{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:radial-gradient(circle at 78% 24%,#3f8a57 0,transparent 46%),var(--leaf-deep)}
+.screen img,.screen iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.play{position:absolute;left:50%;top:50%;width:var(--p,48px);height:var(--p,48px);transform:translate(-50%,-50%);border-radius:50%;background:var(--tang);box-shadow:0 0 0 5px rgba(255,255,255,.85);transition:transform .2s}
+.lead .play{--p:72px}
+.play::after{content:"";position:absolute;left:39%;top:29%;width:32%;height:42%;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+.screen:hover .play{transform:translate(-50%,-50%) scale(1.08)}
+.dur{position:absolute;right:10px;top:10px;background:#111614;color:#fff;font-size:12.5px;font-weight:700;line-height:1;padding:5px 8px}
+.vtxt{display:flex;gap:14px;align-items:flex-start}
+.rank{font-family:var(--f-num);font-weight:300;font-size:46px;line-height:.9;color:var(--leaf-deep);flex:none}
+.lead .rank{font-size:84px}
+.vid h3{font-family:var(--f-head);font-weight:700;font-size:17px;line-height:1.4}
+.lead h3{font-weight:900;font-size:clamp(21px,2.4vw,28px)}
+.vid p{font-size:14px;line-height:1.6;color:#46524a;margin-top:4px}
+.vid:not(.lead) p{display:none}
+.views{display:inline-block;margin-top:6px;font-size:13.5px;font-weight:700;color:var(--leaf-deep)}
+.vfoot{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;font-size:13px;color:#46524a}
+.btn.yt{background:var(--leaf-deep);border-color:var(--leaf-deep);color:#fff}
+@media (max-width:900px){.vids{grid-template-columns:1fr 1fr}.vid.lead{grid-column:1/-1;grid-row:auto}}
+@media (max-width:560px){.vids{grid-template-columns:minmax(0,1fr)}.play,.lead .play{--p:56px}.lead .rank{font-size:46px}.vid p,.vid:not(.lead) p{display:block}}
+
 /* contact */
 .contact{background:var(--tang);color:#fff}
 .contact .grid{align-items:start}
@@ -316,7 +347,8 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
 <header class="bar">
   <div class="in">
     <a class="logo" href="#top"><svg class="slice" style="--s:26px;color:var(--tang)"><use href="#slice"/></svg>샛별한라봉농장</a>
-    <nav aria-label="섹션"><a href="#about">ABOUT</a><a href="#tech">TECHNOLOGY</a><a href="#bio">GREEN BIO</a><a href="#awards">AWARDS</a><a href="#edu">COMMUNITY</a><a href="#produce">OUR CITRUS</a><a href="#contact">CONTACT</a></nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">메뉴</button>
+    <nav id="menu" aria-label="주 메뉴"><a href="#about">소개</a><a href="#tech">재배기술</a><a href="#bio">친환경 연구</a><a href="#awards">수상</a><a href="#edu">교육·나눔</a><a href="#video">동영상</a><a href="#produce">생산 과수</a><a href="#contact">문의</a></nav>
     <a class="call" href="tel:01036991473">☎ 010-3699-1473</a>
   </div>
 </header>
@@ -566,10 +598,50 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
   </div>
 </section>
 
-<!-- 06 PRODUCE -->
+<!-- 06 VIDEO -->
+<section class="sec sea" id="video">
+  <div class="in grid">
+    <div class="idx"><span class="no">06</span><span class="lab">Farm Video</span></div>
+    <div class="body">
+      <div>
+        <h2>영상으로 배우는 <em>명인의 재배기술</em></h2>
+        <p class="deck">김종우 마이스터의 유튜브 채널에서 가장 많이 본 영상 3편입니다.</p>
+      </div>
+      <div class="vids">
+        <article class="vid lead">
+          <a class="screen" href="https://www.youtube.com/watch?v=2KjE66clqqo" data-yt="2KjE66clqqo" target="_blank" rel="noopener" aria-label="감귤나무 정지전정 작업 동영상 재생">
+            <img src="images/video-pruning.jpg" alt="" loading="lazy" width="956" height="534">
+            <span class="play" aria-hidden="true"></span><span class="dur">2:52</span>
+          </a>
+          <div class="vtxt"><span class="rank">1</span><div><h3>감귤나무 정지전정 작업</h3><p>감귤나무 가지를 다듬는 정지전정 방법을 설명합니다.</p><span class="views">조회수 1.4만회</span></div></div>
+        </article>
+        <article class="vid">
+          <a class="screen" href="https://www.youtube.com/watch?v=Kukj2GeyYHg" data-yt="Kukj2GeyYHg" target="_blank" rel="noopener" aria-label="감귤나무 병해충 방제 동영상 재생">
+            <img src="images/video-pest.jpg" alt="" loading="lazy" width="640" height="358">
+            <span class="play" aria-hidden="true"></span><span class="dur">7:20</span>
+          </a>
+          <div class="vtxt"><span class="rank">2</span><div><h3>감귤나무 병해충 방제</h3><p>감귤나무 병해충 방제 방법을 설명합니다.</p><span class="views">조회수 8.5천회</span></div></div>
+        </article>
+        <article class="vid">
+          <a class="screen" href="https://www.youtube.com/watch?v=v4O_7zIu990" data-yt="v4O_7zIu990" target="_blank" rel="noopener" aria-label="해거리 예비지 설정 방법 동영상 재생">
+            <img src="images/video-haegeori.jpg" alt="" loading="lazy" width="640" height="358">
+            <span class="play" aria-hidden="true"></span><span class="dur">7:11</span>
+          </a>
+          <div class="vtxt"><span class="rank">3</span><div><h3>해거리 예비지 설정 방법</h3><p>해거리에 대비한 예비지 설정 방법을 설명합니다.</p><span class="views">조회수 7.8천회</span></div></div>
+        </article>
+      </div>
+      <div class="vfoot">
+        <a class="btn yt" href="https://www.youtube.com/@%EC%83%9B%EB%B3%84%ED%95%9C%EB%9D%BC%EB%B4%89%EB%86%8D%EC%9E%A5/videos" target="_blank" rel="noopener">유튜브에서 전체 영상 보기 ↗</a>
+        <span>조회수는 2026년 12월 기준입니다.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PRODUCE -->
 <section class="sec alt" id="produce">
   <div class="in grid">
-    <div class="idx"><span class="no">06</span><span class="lab">Our Citrus</span></div>
+    <div class="idx"><span class="no">07</span><span class="lab">Our Citrus</span></div>
     <div class="body">
       <div>
         <h2>명인의 귤밭에서 <em>나는 과일</em></h2>
@@ -634,10 +706,10 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
   </div>
 </section>
 
-<!-- 07 -->
+<!-- 08 -->
 <section class="sec contact" id="contact">
   <div class="in grid">
-    <div class="idx"><span class="no">07</span><span class="lab">Farm &amp; Contact</span></div>
+    <div class="idx"><span class="no">08</span><span class="lab">Farm &amp; Contact</span></div>
     <div class="body" style="gap:28px">
       <div>
         <h2>효돈 귤밭으로 <em>오세요</em></h2>
@@ -676,6 +748,28 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
 </div>
 
 <script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('menu');
+  function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'닫기':'메뉴'}
+  b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+  n.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus()}});
+})();
+/* 동영상: 사이트에서는 그 자리에서 재생, 미리보기 창 안에서는 유튜브로 이동 */
+if(window.self===window.top&&/^https?:$/.test(location.protocol)){
+  document.querySelectorAll('.screen[data-yt]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+      e.preventDefault();
+      var d=document.createElement('div'),f=document.createElement('iframe');
+      d.className='screen';
+      f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&playsinline=1';
+      f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+      d.appendChild(f);a.replaceWith(d);f.focus();
+    });
+  });
+}
 document.getElementById('copyAddr').addEventListener('click',function(e){
   var el=document.getElementById('addr'),b=e.currentTarget;
   function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);}
