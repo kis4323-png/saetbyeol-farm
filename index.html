@@ -247,6 +247,10 @@ td.hl{color:var(--tang);font-weight:700}
 @media (max-width:1000px){.produce-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.produce-grid{grid-template-columns:1fr}}
 
+.prod .btn.off{background:#eef0ec;border-color:#eef0ec;color:#5a625c}
+.prod .btn.off:hover{transform:none}
+.prod dd small{font-weight:500;color:var(--muted)}
+
 /* order form */
 .orderbox{width:min(760px,100%);max-width:none;height:min(920px,94vh);height:min(920px,94dvh);max-height:none;margin:auto;padding:0;border:0;border-radius:4px;background:#fff0d9;color:var(--ink);overflow:hidden}
 .orderbox[open]{display:flex;flex-direction:column}
@@ -255,6 +259,7 @@ td.hl{color:var(--tang);font-weight:700}
 .orderbox h2{font-family:var(--f-head);font-weight:900;font-size:18px;line-height:1.3;margin-right:auto}
 .orderbox header a{font-size:13.5px;font-weight:700;padding:11px 4px}
 .orderbox header button{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#fff;color:var(--leaf-deep);font:700 14px var(--f-head);cursor:pointer}
+.orderbox .pay{padding:9px 18px;background:var(--tang-soft);font-size:14.5px;line-height:1.5}
 .orderbox iframe{flex:1;width:100%;min-height:0;border:0}
 html.ordering{overflow:hidden}
 @media (max-width:760px){.orderbox{width:100%;height:100vh;height:100dvh;border-radius:0}.orderbox header{padding-top:calc(10px + env(safe-area-inset-top,0px))}}
@@ -667,7 +672,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
             <h3>한라봉 <small>HALLABONG</small></h3>
             <p>꼭지가 볼록 솟은 제주 대표 만감류. 농장 이름을 건 주력 품목으로, 진한 단맛과 향이 특징입니다.</p>
             <dl><div><dt>출하</dt><dd>1월 ~ 3월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLSfwk0B13IyK5pgewIfzOrpdJfVSd3I3OgRGE7I90G8Fqgoh5A/viewform" target="_blank" rel="noopener">주문하기</a>
+            <span class="btn off">주문 준비 중</span>
           </div>
         </article>
         <article class="prod">
@@ -676,7 +681,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
             <h3>천혜향 <small>CHEONHYEHYANG</small></h3>
             <p>얇고 매끈한 껍질에 향이 진한 만감류. 과즙이 풍부하고 식감이 부드럽습니다.</p>
             <dl><div><dt>출하</dt><dd>2월 ~ 3월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLSfwk0B13IyK5pgewIfzOrpdJfVSd3I3OgRGE7I90G8Fqgoh5A/viewform" target="_blank" rel="noopener">주문하기</a>
+            <span class="btn off">주문 준비 중</span>
           </div>
         </article>
         <article class="prod">
@@ -685,7 +690,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
             <h3>레드향 <small>REDHYANG</small></h3>
             <p>붉은빛이 도는 껍질이 잘 벗겨지고, 알이 크고 단맛이 높은 겨울 만감류입니다.</p>
             <dl><div><dt>출하</dt><dd>12월 ~ 2월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLSfwk0B13IyK5pgewIfzOrpdJfVSd3I3OgRGE7I90G8Fqgoh5A/viewform" target="_blank" rel="noopener">주문하기</a>
+            <span class="btn off">주문 준비 중</span>
           </div>
         </article>
         <article class="prod">
@@ -693,12 +698,12 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
           <div class="txt">
             <h3>노지감귤 <small>MANDARIN</small></h3>
             <p>효돈 햇볕과 바람 속에서 자란 제주 감귤. 가락시장 최고가를 기록한 당도 관리 기술이 적용됩니다.</p>
-            <dl><div><dt>출하</dt><dd>10월 ~ 1월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
+            <dl><div><dt>출하</dt><dd>10월 ~ 1월</dd></div><div><dt>규격</dt><dd>10kg · 5kg</dd></div><div><dt>가격</dt><dd>10kg 40,000원<br>5kg 28,000원<br><small>택배비 포함</small></dd></div></dl>
             <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLSfwk0B13IyK5pgewIfzOrpdJfVSd3I3OgRGE7I90G8Fqgoh5A/viewform" target="_blank" rel="noopener">주문하기</a>
           </div>
         </article>
       </div>
-      <p class="notice">지금 주문할 수 있는 품목과 가격은 주문서에서 확인해 주세요. 주문서에 없는 품목은 <a href="tel:01036991473">010-3699-1473</a>으로 문의해 주세요.</p>
+      <p class="notice">지금은 노지감귤만 온라인으로 주문하실 수 있습니다. 입금 계좌는 <b>농협 903057-52-094837 (예금주 김종우)</b>입니다.</p>
       <div class="block">
         <div class="block-h"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg><h3>제철 달력</h3></div>
         <div class="season">
@@ -757,6 +762,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
 
 <dialog class="orderbox" id="orderBox" aria-labelledby="orderTitle">
   <header><h2 id="orderTitle">택배 주문서</h2><a href="https://docs.google.com/forms/d/e/1FAIpQLSfwk0B13IyK5pgewIfzOrpdJfVSd3I3OgRGE7I90G8Fqgoh5A/viewform" target="_blank" rel="noopener">새 창으로 열기</a><button type="button" id="orderClose">닫기</button></header>
+  <p class="pay">입금 계좌 <b>농협 903057-52-094837</b> 예금주 김종우</p>
 </dialog>
 
 <div class="dock">
