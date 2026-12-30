@@ -222,7 +222,7 @@ td.hl{color:var(--tang);font-weight:700}
 .prod dt{color:var(--muted)}
 .prod dd{margin:0;font-weight:700}
 .prod dd.tbd{color:var(--tang)}
-.prod .btn{margin-top:6px;justify-content:center;color:var(--leaf-deep);padding:10px 16px}
+.prod .btn{margin-top:6px;justify-content:center;background:var(--leaf-deep);border-color:var(--leaf-deep);color:#fff;font-size:15px;min-height:46px;padding:10px 16px}
 .fruit.cheon{border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff3d8 0 5%,#ffcf7a 18%,#ffa63a 44%,#f08518 70%,#cf6410 95%)}
 .fruit.cheon::before{width:18%;height:12%;top:-4%}
 .fruit.red{height:calc(var(--s)*.8);border-radius:50%/52%;background:radial-gradient(circle at 34% 30%,#ffd9c4 0 5%,#ff9a6a 18%,#f2602a 44%,#d9431a 70%,#a82e10 95%)}
@@ -246,6 +246,23 @@ td.hl{color:var(--tang);font-weight:700}
 .notice{font-size:12.5px;color:var(--muted);border-left:3px solid var(--tang);padding-left:12px}
 @media (max-width:1000px){.produce-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.produce-grid{grid-template-columns:1fr}}
+
+.prod .btn.off{background:#eef0ec;border-color:#eef0ec;color:#5a625c}
+.prod .btn.off:hover{transform:none}
+.prod dd small{font-weight:500;color:var(--muted)}
+
+/* order form */
+.orderbox{width:min(760px,100%);max-width:none;height:min(920px,94vh);height:min(920px,94dvh);max-height:none;margin:auto;padding:0;border:0;border-radius:4px;background:#fff0d9;color:var(--ink);overflow:hidden}
+.orderbox[open]{display:flex;flex-direction:column}
+.orderbox::backdrop{background:rgba(22,54,38,.78)}
+.orderbox header{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;background:var(--leaf-deep);color:#fff}
+.orderbox h2{font-family:var(--f-head);font-weight:900;font-size:18px;line-height:1.3;margin-right:auto}
+.orderbox header a{font-size:13.5px;font-weight:700;padding:11px 4px}
+.orderbox header button{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#fff;color:var(--leaf-deep);font:700 14px var(--f-head);cursor:pointer}
+.orderbox .pay{padding:9px 18px;background:var(--tang-soft);font-size:14.5px;line-height:1.5}
+.orderbox iframe{flex:1;width:100%;min-height:0;border:0}
+html.ordering{overflow:hidden}
+@media (max-width:760px){.orderbox{width:100%;height:100vh;height:100dvh;border-radius:0}.orderbox header{padding-top:calc(10px + env(safe-area-inset-top,0px))}}
 
 /* video */
 .vids{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px 24px;align-items:start}
@@ -655,7 +672,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
             <h3>한라봉 <small>HALLABONG</small></h3>
             <p>꼭지가 볼록 솟은 제주 대표 만감류. 농장 이름을 건 주력 품목으로, 진한 단맛과 향이 특징입니다.</p>
             <dl><div><dt>출하</dt><dd>1월 ~ 3월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn" href="#contact">주문 문의</a>
+            <span class="btn off">주문 준비 중</span>
           </div>
         </article>
         <article class="prod">
@@ -664,7 +681,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
             <h3>천혜향 <small>CHEONHYEHYANG</small></h3>
             <p>얇고 매끈한 껍질에 향이 진한 만감류. 과즙이 풍부하고 식감이 부드럽습니다.</p>
             <dl><div><dt>출하</dt><dd>2월 ~ 3월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn" href="#contact">주문 문의</a>
+            <span class="btn off">주문 준비 중</span>
           </div>
         </article>
         <article class="prod">
@@ -673,7 +690,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
             <h3>레드향 <small>REDHYANG</small></h3>
             <p>붉은빛이 도는 껍질이 잘 벗겨지고, 알이 크고 단맛이 높은 겨울 만감류입니다.</p>
             <dl><div><dt>출하</dt><dd>12월 ~ 2월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn" href="#contact">주문 문의</a>
+            <span class="btn off">주문 준비 중</span>
           </div>
         </article>
         <article class="prod">
@@ -681,11 +698,12 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
           <div class="txt">
             <h3>노지감귤 <small>MANDARIN</small></h3>
             <p>효돈 햇볕과 바람 속에서 자란 제주 감귤. 가락시장 최고가를 기록한 당도 관리 기술이 적용됩니다.</p>
-            <dl><div><dt>출하</dt><dd>10월 ~ 1월</dd></div><div><dt>규격</dt><dd class="tbd">[입력 예정]</dd></div><div><dt>가격</dt><dd class="tbd">[입력 예정]</dd></div></dl>
-            <a class="btn" href="#contact">주문 문의</a>
+            <dl><div><dt>출하</dt><dd>10월 ~ 1월</dd></div><div><dt>규격</dt><dd>10kg · 5kg</dd></div><div><dt>가격</dt><dd>10kg 40,000원<br>5kg 28,000원<br><small>택배비 포함</small></dd></div></dl>
+            <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLSexO1M29KaXYpY0olQxzkynLNbG2XAs_HWYVh9mh1Z229xwWw/viewform" target="_blank" rel="noopener">주문하기</a>
           </div>
         </article>
       </div>
+      <p class="notice">지금은 노지감귤만 온라인으로 주문하실 수 있습니다. 입금 계좌는 <b>농협 903057-52-094837 (예금주 김종우)</b>입니다.</p>
       <div class="block">
         <div class="block-h"><svg class="slice" style="--s:30px;color:var(--tang)"><use href="#slice"/></svg><h3>제철 달력</h3></div>
         <div class="season">
@@ -742,6 +760,11 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
 <div class="dolldam" aria-hidden="true"></div>
 <footer><div class="in"><span>© 샛별한라봉농장 · 김종우 명인</span><span>제주특별자치도 서귀포시 효돈로 95 · 010-3699-1473</span></div></footer>
 
+<dialog class="orderbox" id="orderBox" aria-labelledby="orderTitle">
+  <header><h2 id="orderTitle">택배 주문서</h2><a href="https://docs.google.com/forms/d/e/1FAIpQLSexO1M29KaXYpY0olQxzkynLNbG2XAs_HWYVh9mh1Z229xwWw/viewform" target="_blank" rel="noopener">새 창으로 열기</a><button type="button" id="orderClose">닫기</button></header>
+  <p class="pay">입금 계좌 <b>농협 903057-52-094837</b> 예금주 김종우</p>
+</dialog>
+
 <div class="dock">
   <a class="btn fill" href="tel:01036991473">☎ 010-3699-1473</a>
   <a class="btn" href="#way">찾아오시는 길</a>
@@ -754,6 +777,21 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
   b.addEventListener('click',function(){set(!n.classList.contains('open'))});
   n.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus()}});
+})();
+/* 주문하기: 사이트에서는 구글폼을 그 자리에서 열고, 미리보기 창이나 옛 브라우저에서는 새 창으로 이동 */
+(function(){
+  var box=document.getElementById('orderBox'),f;
+  if(window.self!==window.top||!/^https?:$/.test(location.protocol)||!box.showModal)return;
+  document.querySelectorAll('a.order').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+      e.preventDefault();
+      if(!f){f=document.createElement('iframe');f.title='샛별농장 감귤 택배 주문서';f.src=a.href+'?embedded=true';box.appendChild(f)}
+      box.showModal();document.documentElement.classList.add('ordering');
+    });
+  });
+  document.getElementById('orderClose').addEventListener('click',function(){box.close()});
+  box.addEventListener('close',function(){document.documentElement.classList.remove('ordering')});
 })();
 /* 동영상: 사이트에서는 그 자리에서 재생, 미리보기 창 안에서는 유튜브로 이동 */
 if(window.self===window.top&&/^https?:$/.test(location.protocol)){
