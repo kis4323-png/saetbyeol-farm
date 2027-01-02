@@ -310,6 +310,9 @@ html.ordering{overflow:hidden}
 @media (max-width:480px){.btn.map{flex:1 1 100%;min-width:0}}
 footer{background:var(--leaf-deep);color:#a9bfb0;font-size:12.5px}
 footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-block:22px}
+/* 농장 관리 버튼(택배송장 앱): 농장 운영용, 스마트폰에서만 보여요 */
+.farm-admin{display:none}
+@media (max-width:760px){.farm-admin{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 15px;border:1px solid rgba(255,255,255,.28);border-radius:999px;font-size:12.5px;font-weight:700;color:#dfe9e2;text-decoration:none}}
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;background:var(--leaf-deep);
   padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
@@ -758,7 +761,7 @@ footer .in{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;pa
 </section>
 </main>
 <div class="dolldam" aria-hidden="true"></div>
-<footer><div class="in"><span>© 샛별한라봉농장 · 김종우 명인</span><span>제주특별자치도 서귀포시 효돈로 95 · 010-3699-1473</span></div></footer>
+<footer><div class="in"><span>© 샛별한라봉농장 · 김종우 명인</span><span>제주특별자치도 서귀포시 효돈로 95 · 010-3699-1473</span><a class="farm-admin" href="https://taekbae-app.netlify.app/" target="_blank" rel="noopener">🗂️ 농장 관리</a></div></footer>
 
 <dialog class="orderbox" id="orderBox" aria-labelledby="orderTitle">
   <header><h2 id="orderTitle">택배 주문서</h2><a href="https://docs.google.com/forms/d/e/1FAIpQLSexO1M29KaXYpY0olQxzkynLNbG2XAs_HWYVh9mh1Z229xwWw/viewform" target="_blank" rel="noopener">새 창으로 열기</a><button type="button" id="orderClose">닫기</button></header>
